@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | شمس المستقبل</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        .form-group textarea {
+            height: 120px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-solar-panel"></i>
+                    شمس<span>المستقبل</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="projects.html">مشاريعنا</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section"
+        style="background: var(--dark-gray); color: white; padding-top: 150px; text-align: center;">
+        <div class="container">
+            <h1>تواصل معنا</h1>
+            <p>نحن هنا للإجابة على جميع استفساراتكم</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; gap: 50px;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="color: var(--secondary-color); margin-bottom: 30px;">أرسل لنا رسالة</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>الاسم الكامل</label>
+                            <input type="text" id="name" required placeholder="مثلاً: محمد أحمد">
+                        </div>
+                        <div class="form-group">
+                            <label>رقم الهاتف</label>
+                            <input type="tel" id="phone" required placeholder="05xxxxxxxx">
+                        </div>
+                        <div class="form-group">
+                            <label>البريد الإلكتروني</label>
+                            <input type="email" id="email" required placeholder="email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>الرسالة</label>
+                            <textarea id="message" required placeholder="اكتب تفاصيل طلبك هنا..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الطلب</button>
+                    </form>
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="color: var(--secondary-color); margin-bottom: 30px;">معلومات الاتصال</h2>
+                    <div style="margin-bottom: 30px;">
+                        <p><strong><i class="fas fa-map-marker-alt"></i> الموقع:</strong> الرياض، حي الياسمين، طريق
+                            الملك عبدالعزيز</p>
+                        <p><strong><i class="fas fa-phone"></i> الهاتف:</strong> +966 500 000 000</p>
+                        <p><strong><i class="fab fa-whatsapp"></i> واتساب:</strong> +966 500 000 000</p>
+                        <p><strong><i class="fas fa-envelope"></i> البريد:</strong> info@solarcompany.com</p>
+                    </div>
+                    <!-- Placeholder Map -->
+                    <div
+                        style="width: 100%; height: 300px; background: #eee; border-radius: 10px; display: flex; align-items: center; justify-content: center;">
+                        <span style="color: #888;">خريطة جوجل (تحميل...)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-right">
+            <div class="footer-content">
+                <!-- Same footer content -->
+                <div class="footer-links">
+                    <a href="#" class="footer-logo">شمس<span>المستقبل</span></a>
+                    <p>نحن نسعى لتوفير أفضل حلول الطاقة الشمسية في المنطقة بأحدث التقنيات العالمية.</p>
+                </div>
+                <!-- ... other links ... -->
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة &copy; 2024 شمس المستقبل للطاقة الشمسية</p>
+                <div style="margin-top: 30px; border-top: 1px solid #444; padding-top: 20px;">
+                    <img src="images/developer.jpg" alt="المبرمج"
+                        style="width: 150px; height: 150px; border-radius: 50%; border: 4px solid var(--primary-color); object-fit: cover; margin-bottom: 15px;">
+                    <h2
+                        style="color: var(--primary-color); font-size: 2.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
+                        من إعداد المبرمج بن وليد</h2>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        document.getElementById('contactForm')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('شكراً لتواصلك معنا! سيقوم فريقنا بالرد عليك في أقرب وقت ممكن.');
+            e.target.reset();
+        });
+    </script>
+</body>
+
+</html>
